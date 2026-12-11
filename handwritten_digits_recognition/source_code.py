@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 
-data = np.load(r"D:\intership Files\handwritten_digits_recognition\mnist.npz")
+data = np.load("mnist.npz")
 
 X_train = data["x_train"]
 y_train = data["y_train"]
